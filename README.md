@@ -48,7 +48,7 @@ and `/metrics` require the key.
 - `charly.yml` — the `qdrant:` candy entity (the `require:`, `var:`, `env:`,
   `secret_require:`, `env_provide:`, `port:`, `volume:`, `service:`, and `plan:`
   blocks) and the embedded `qdrant-skill:` skill entity.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
